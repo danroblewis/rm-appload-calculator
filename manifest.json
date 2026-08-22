@@ -1,0 +1,8 @@
+{
+    "name": "Calculator",
+    "loadsBackend": false,
+    "entry": "/ui/calculator.qml",
+    "id": "calculator",
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": true
+}
