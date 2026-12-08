@@ -163,6 +163,19 @@ Rectangle {
         height: parent.height - 60
         anchors.centerIn: parent
 
+        Button {
+            text: "Close"
+            Layout.fillWidth: false
+            Layout.fillHeight: false
+            Layout.preferredWidth: 240
+            Layout.preferredHeight: 100
+            Layout.alignment: Qt.AlignRight
+            Layout.topMargin: 30
+            Layout.rightMargin: 30
+            border.color: "white"
+            onClicked: calculator.close()
+        }
+
         Rectangle {
             id: displayField
 
@@ -171,7 +184,8 @@ Rectangle {
 
             Layout.preferredHeight: 120
             Layout.fillWidth: true
-            Layout.margins: 30
+            Layout.leftMargin: 30
+            Layout.rightMargin: 30
             Layout.bottomMargin: 0
 
             Text {
